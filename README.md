@@ -1,6 +1,6 @@
 # Information Technologies Term Project
 
-A multi-page responsive website built as the final term project for my graduate Information Technologies course at Rutgers University, taught by Professor Anselm Spoerri. [Full assignment details](https://aspoerri.comminfo.rutgers.edu/Teaching/InfoTech/Exercises.html#TermProject).
+A multi-page responsive website built as the final term project for my graduate Information Technologies course at Rutgers University.
 
 ## About
 
@@ -51,4 +51,4 @@ Built entirely by me, front to back, including page layout and design, the inter
 
 ## Course Context
 
-Built for a graduate-level Information Technologies course, Rutgers School of Communication and Information, under Professor Anselm Spoerri.
+Built for a graduate-level Information Technologies course, Rutgers School of Communication and Information.
