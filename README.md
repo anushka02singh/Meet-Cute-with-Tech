@@ -1,12 +1,13 @@
-# Information Technologies Term Project
+# Original PHP / MySQL version
 
-Multi-page responsive site built for my graduate Information Technologies course at Rutgers (SC&I): HTML5, CSS3, Bootstrap 4, JavaScript/jQuery.
+These are the server-side files from the original course submission:
 
-**Live site:** https://anushka02singh.github.io/info-tech-term-project/
+- `tools-survey.php` renders the survey form
+- `submit.php` validates the POST data and saves it with a prepared statement
+- `results.php` reads SUM/AVG per tool from the `info_tech_feedback` MySQL table
 
-## Pages
-Home (`index.html`), Info Tech (intro, open source, open-source survey, tools, tools survey, results), Interests (3 movie pages), About.
-
-## Notes
-- Hosted on GitHub Pages, which only serves static files. The tools survey and results pages therefore save to the visitor's browser (localStorage) rather than a shared database.
-- The original PHP + MySQL implementation is kept in [`php-original/`](php-original/) (no credentials included).
+GitHub Pages cannot run PHP, so the live site uses `tools-survey.html` and
+`results.html` in the repo root, which store responses in the visitor's browser
+(localStorage) instead. To run the PHP version, use a PHP + MySQL host and
+create a `config.php` that defines `$conn` (a `mysqli` connection). Never commit
+real credentials.
