@@ -7,7 +7,7 @@
     try {
       var links = document.querySelectorAll('.navbar-custom a, .nav-link');
       var path = window.location.pathname.split('/').pop();
-      if(!path) path = 'home.html';
+      if(!path) path = 'index.html';
       links.forEach(function(a){
         var href = a.getAttribute('href');
         if(!href) return;

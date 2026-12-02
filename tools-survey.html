@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tools Survey</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+.navbar-toggler {
+  border-color: white;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Active nav fix */
+.nav-link.active {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+    body {
+      background-color: #f7f3f8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page-wrap {
+      flex: 1;
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    h1, h2 {
+      color: #4a235a;
+    }
+
+    .tool-row {
+      margin-bottom: 25px;
+    }
+
+    .radio-group label {
+      display: inline-block;
+      margin-right: 15px;
+    }
+
+    footer {
+      background-color: #4a235a;
+      color: white;
+      text-align: center;
+      padding: 12px 0;
+      margin-top: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-custom">
+  <a class="navbar-brand" href="index.html">Term Project</a>
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="mainNav">
+    <ul class="navbar-nav ml-auto">
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">Home</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle active" href="#" data-toggle="dropdown">Info Tech</a>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="intro.html">Info Tech Intro</a>
+          <a class="dropdown-item" href="open-source.html">Open Source</a>
+          <a class="dropdown-item" href="survey.html">Open Source Survey</a>
+          <a class="dropdown-item" href="tools.html">Tools</a>
+          <a class="dropdown-item active" href="tools-survey.html">Tools Survey</a>
+          <a class="dropdown-item" href="results.html">Survey Results</a>
+        </div>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Interests</a>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="interests.html">Interests Intro</a>
+          <a class="dropdown-item" href="movie1.html">Movie 1</a>
+          <a class="dropdown-item" href="movie2.html">Movie 2</a>
+          <a class="dropdown-item" href="movie3.html">Movie 3</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="about.html">About</a>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+
+<main class="page-wrap">
+  <div id="msg"></div>
+
+  <h1 class="mb-4">Technology Tools Usability Survey</h1>
+  <p class="mb-4">
+    Please rate the following technologies based on how easy they are to use.
+    <strong>1 = Easy, 5 = Difficult</strong>
+  </p>
+
+  <form id="toolsForm">
+
+    <div class='tool-row'>
+      <strong>HTML:</strong> Markup language used to structure web pages.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='html' value='1' required> 1</label>
+          <label><input type='radio' name='html' value='2' required> 2</label>
+          <label><input type='radio' name='html' value='3' required> 3</label>
+          <label><input type='radio' name='html' value='4' required> 4</label>
+          <label><input type='radio' name='html' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>CSS:</strong> Stylesheet language to design web pages.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='css' value='1' required> 1</label>
+          <label><input type='radio' name='css' value='2' required> 2</label>
+          <label><input type='radio' name='css' value='3' required> 3</label>
+          <label><input type='radio' name='css' value='4' required> 4</label>
+          <label><input type='radio' name='css' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>JavaScript:</strong> Programming language to make web pages interactive.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='javascript' value='1' required> 1</label>
+          <label><input type='radio' name='javascript' value='2' required> 2</label>
+          <label><input type='radio' name='javascript' value='3' required> 3</label>
+          <label><input type='radio' name='javascript' value='4' required> 4</label>
+          <label><input type='radio' name='javascript' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>XML:</strong> Markup language to store and transport data.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='xml' value='1' required> 1</label>
+          <label><input type='radio' name='xml' value='2' required> 2</label>
+          <label><input type='radio' name='xml' value='3' required> 3</label>
+          <label><input type='radio' name='xml' value='4' required> 4</label>
+          <label><input type='radio' name='xml' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>Python:</strong> High-level programming language used for various applications.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='python' value='1' required> 1</label>
+          <label><input type='radio' name='python' value='2' required> 2</label>
+          <label><input type='radio' name='python' value='3' required> 3</label>
+          <label><input type='radio' name='python' value='4' required> 4</label>
+          <label><input type='radio' name='python' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>MySQL:</strong> Database system.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='mysql' value='1' required> 1</label>
+          <label><input type='radio' name='mysql' value='2' required> 2</label>
+          <label><input type='radio' name='mysql' value='3' required> 3</label>
+          <label><input type='radio' name='mysql' value='4' required> 4</label>
+          <label><input type='radio' name='mysql' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>PHP:</strong> Server-side scripting language.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='php' value='1' required> 1</label>
+          <label><input type='radio' name='php' value='2' required> 2</label>
+          <label><input type='radio' name='php' value='3' required> 3</label>
+          <label><input type='radio' name='php' value='4' required> 4</label>
+          <label><input type='radio' name='php' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>Bootstrap:</strong> CSS framework for responsive design.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='bootstrap' value='1' required> 1</label>
+          <label><input type='radio' name='bootstrap' value='2' required> 2</label>
+          <label><input type='radio' name='bootstrap' value='3' required> 3</label>
+          <label><input type='radio' name='bootstrap' value='4' required> 4</label>
+          <label><input type='radio' name='bootstrap' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>APIs:</strong> Application programming interfaces.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='apis' value='1' required> 1</label>
+          <label><input type='radio' name='apis' value='2' required> 2</label>
+          <label><input type='radio' name='apis' value='3' required> 3</label>
+          <label><input type='radio' name='apis' value='4' required> 4</label>
+          <label><input type='radio' name='apis' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <div class='tool-row'>
+      <strong>VS Code:</strong> Source-code editor.<br>
+      <div class='radio-group'>
+          <label><input type='radio' name='vsCode' value='1' required> 1</label>
+          <label><input type='radio' name='vsCode' value='2' required> 2</label>
+          <label><input type='radio' name='vsCode' value='3' required> 3</label>
+          <label><input type='radio' name='vsCode' value='4' required> 4</label>
+          <label><input type='radio' name='vsCode' value='5' required> 5</label>
+          </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-lg mt-3">Submit Survey</button>
+    <button type="reset" class="btn btn-secondary btn-lg mt-3 ml-2">Reset</button>
+  </form>
+  <p class="text-muted small mt-4">This is the static GitHub Pages version: responses are saved in your own browser (localStorage), not a shared database. The original PHP/MySQL version is in the <code>php-original</code> folder.</p>
+</main>
+
+<footer>Created for InfoTech Classes</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<script>
+(function(){
+  var KEY='infotech_tools_survey';
+  var form=document.getElementById('toolsForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var entry={};
+    new FormData(form).forEach(function(v,k){entry[k]=parseInt(v,10);});
+    var box=document.getElementById('msg');
+    try{
+      var all=JSON.parse(localStorage.getItem(KEY)||'[]');
+      all.push(entry);
+      localStorage.setItem(KEY,JSON.stringify(all));
+      box.innerHTML='<div class="alert alert-success text-center">Your responses were saved. <a href="results.html">View results</a></div>';
+      form.reset();
+    }catch(err){
+      box.innerHTML='<div class="alert alert-danger text-center">Could not save your responses in this browser.</div>';
+    }
+    window.scrollTo(0,0);
+  });
+})();
+</script>
+
+</body>
+</html>
